@@ -1,0 +1,5 @@
+9d551e4f5ffa016192437bbd2daa2d89788a4b25b4d3f55d8ed5dfa0a537166e  0001-build-install-media-lirc.h-BTS-872074.patch
+bece80f1fab815c3c170b744bf10f0c0b31084d444bfff6240d09b0243c790e5  0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch
+8f454dcc4c1c6fad4ee206d272304422e499fe12736c1b1d2970dde2eee30922  0003-asyncio.get_event_loop-can-return-an-error-in-python.patch
+15e8e2aa4537dabfcd7730b36352442fd6f10d8e9eb1a49fed06d4274072e9e3  99-remote-control-lirc.rules
+877f058364a7ac1cf4b55603f5e179f3ca77ee08015a01303cc22e02ac2118d3  lirc-0.10.2.tar.bz2

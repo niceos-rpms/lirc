@@ -1,0 +1,185 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lirc:lirc:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "xsltproc",
+      "alsa-lib-devel",
+      "autoconf",
+      "automake",
+      "checkpolicy",
+      "doxygen",
+      "expect",
+      "gcc-c++",
+      "kernel-headers",
+      "libXt-devel",
+      "libftdi-devel",
+      "libtool",
+      "libusb-compat-0.1-devel",
+      "libusb1-devel",
+      "libxslt",
+      "make",
+      "portaudio-devel",
+      "python3-PyYAML",
+      "python3-devel",
+      "python3-setuptools",
+      "socat",
+      "systemd-devel"
+    ],
+    "Obsoletes": [
+      "lirc <= 0.9.1a"
+    ],
+    "Provides": [
+      "lirc = 0.10.2-1"
+    ],
+    "Requires": [
+      "gnome-icon-theme",
+      "lirc(x86-64) = 0.10.2-1",
+      "lirc-config = 0.10.2-1",
+      "lirc-core(x86-64) = 0.10.2-1",
+      "lirc-doc = 0.10.2-1",
+      "lirc-drv-ftdi(x86-64) = 0.10.2-1",
+      "lirc-drv-portaudio(x86-64) = 0.10.2-1",
+      "lirc-libs(x86-64) = 0.10.2-1",
+      "lirc-tools-gui(x86-64) = 0.10.2-1",
+      "lockdev",
+      "python3-PyYAML",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lirc@0.10.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "82871de899eeab0d32abe272b2b59f5f88a1d917ae37f5a1587dc6dee5ccd6be",
+  "metadata_format": 2,
+  "package_dir": "lirc",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lirc.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lirc-0.10.2.tar.bz2",
+        "gost12": "877f058364a7ac1cf4b55603f5e179f3ca77ee08015a01303cc22e02ac2118d3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lirc-0.10.2.tar.bz2",
+        "remote_url": "https://downloads.sourceforge.net/project/lirc/LIRC/0.10.2/lirc-0.10.2.tar.bz2",
+        "sha256": "3d44ec8274881cf262f160805641f0827ffcc20ade0d85e7e6f3b90e0d3d222a",
+        "size": 2418298,
+        "token": "https://downloads.sourceforge.net/project/lirc/LIRC/0.10.2/lirc-0.10.2.tar.bz2",
+        "wanted": "lirc-0.10.2.tar.bz2"
+      },
+      {
+        "dst_name": "99-remote-control-lirc.rules",
+        "gost12": "15e8e2aa4537dabfcd7730b36352442fd6f10d8e9eb1a49fed06d4274072e9e3",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "99-remote-control-lirc.rules",
+        "remote_url": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/99-remote-control-lirc.rules",
+        "sha256": "d00bc50ad1eb0786e6a91ad0d6c757b7e43f980900a386a5275ee7b273d5ca1d",
+        "size": 40,
+        "token": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/99-remote-control-lirc.rules",
+        "wanted": "99-remote-control-lirc.rules"
+      },
+      {
+        "dst_name": "0001-build-install-media-lirc.h-BTS-872074.patch",
+        "gost12": "9d551e4f5ffa016192437bbd2daa2d89788a4b25b4d3f55d8ed5dfa0a537166e",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "0001-build-install-media-lirc.h-BTS-872074.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0001-build-install-media-lirc.h-BTS-872074.patch",
+        "sha256": "76454fabdf6a590971218bfaf70d52890d5c3520683b1a425a36b0181b9a4a1b",
+        "size": 1908,
+        "token": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0001-build-install-media-lirc.h-BTS-872074.patch",
+        "wanted": "0001-build-install-media-lirc.h-BTS-872074.patch"
+      },
+      {
+        "dst_name": "0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch",
+        "gost12": "bece80f1fab815c3c170b744bf10f0c0b31084d444bfff6240d09b0243c790e5",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch",
+        "sha256": "021cc7b144a3f977b01ce4d09d669e535c6ce26943f65ff04e54dd73edfa9056",
+        "size": 1120,
+        "token": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch",
+        "wanted": "0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch"
+      },
+      {
+        "dst_name": "0003-asyncio.get_event_loop-can-return-an-error-in-python.patch",
+        "gost12": "8f454dcc4c1c6fad4ee206d272304422e499fe12736c1b1d2970dde2eee30922",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "0003-asyncio.get_event_loop-can-return-an-error-in-python.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0003-asyncio.get_event_loop-can-return-an-error-in-python.patch",
+        "sha256": "6d766e1bfee16f8f4da4925e2a7005fc0e05df91849b2fe3023d424870f59aa3",
+        "size": 1001,
+        "token": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0003-asyncio.get_event_loop-can-return-an-error-in-python.patch",
+        "wanted": "0003-asyncio.get_event_loop-can-return-an-error-in-python.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 2,
+    "total": 5
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.10.2-1",
+    "gost12": "08bb9ce775592f478db15c6f8177091f24a9922f917c9bbe7e502c88b7182f55",
+    "license": "GPL-2.0-only AND LicenseRef-Callaway-BSD",
+    "name_tag": "lirc",
+    "preprocessed_sha256": "c8c0c4b8b5ef3d84c9ce60885420da99cb6aa855016c16371d22fe63cbbb4959",
+    "release": "1",
+    "sha256": "dc233ab74961595deccd5d686aed466e20d5281b47718e21424a2668134bcc69",
+    "summary": "Linux infrared remote control package",
+    "url": "http://www.lirc.org/",
+    "version": "0.10.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "src.fedoraproject.org",
+      "www.lirc.org"
+    ]
+  }
+}

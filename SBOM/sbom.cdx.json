@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.lirc.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND LicenseRef-Callaway-BSD"
+          }
+        }
+      ],
+      "name": "lirc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lirc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.10.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dc233ab74961595deccd5d686aed466e20d5281b47718e21424a2668134bcc69"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "82871de899eeab0d32abe272b2b59f5f88a1d917ae37f5a1587dc6dee5ccd6be"
+        }
+      ],
+      "purl": "pkg:rpm/lirc@0.10.2-1",
+      "type": "library",
+      "version": "0.10.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d44ec8274881cf262f160805641f0827ffcc20ade0d85e7e6f3b90e0d3d222a"
+        }
+      ],
+      "name": "lirc-0.10.2.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/project/lirc/LIRC/0.10.2/lirc-0.10.2.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lirc-0.10.2.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d00bc50ad1eb0786e6a91ad0d6c757b7e43f980900a386a5275ee7b273d5ca1d"
+        }
+      ],
+      "name": "99-remote-control-lirc.rules",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/99-remote-control-lirc.rules"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "99-remote-control-lirc.rules"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "76454fabdf6a590971218bfaf70d52890d5c3520683b1a425a36b0181b9a4a1b"
+        }
+      ],
+      "name": "0001-build-install-media-lirc.h-BTS-872074.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0001-build-install-media-lirc.h-BTS-872074.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-build-install-media-lirc.h-BTS-872074.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "021cc7b144a3f977b01ce4d09d669e535c6ce26943f65ff04e54dd73edfa9056"
+        }
+      ],
+      "name": "0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0002-Revert-build-Fix-missing-media-lirc.h-BTS-872074.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6d766e1bfee16f8f4da4925e2a7005fc0e05df91849b2fe3023d424870f59aa3"
+        }
+      ],
+      "name": "0003-asyncio.get_event_loop-can-return-an-error-in-python.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lirc/raw/rawhide/f/0003-asyncio.get_event_loop-can-return-an-error-in-python.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0003-asyncio.get_event_loop-can-return-an-error-in-python.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.lirc.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND LicenseRef-Callaway-BSD"
+          }
+        }
+      ],
+      "name": "lirc",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lirc"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.10.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "dc233ab74961595deccd5d686aed466e20d5281b47718e21424a2668134bcc69"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "82871de899eeab0d32abe272b2b59f5f88a1d917ae37f5a1587dc6dee5ccd6be"
+        }
+      ],
+      "purl": "pkg:rpm/lirc@0.10.2-1",
+      "type": "library",
+      "version": "0.10.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
